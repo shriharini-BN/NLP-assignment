@@ -1,0 +1,46 @@
+Conceptual Understanding
+1. Difference between "Love" and "love"
+
+In NLP, "Love" and "love" are different tokens if case-sensitive.
+"Love" → may indicate start of sentence or proper noun
+"love" → normal word
+
+Without normalization:
+Model treats them as two different words 👉 With lowercasing:
+Both become same token → better consistency
+
+
+2. What happens if stopwords are not removed?
+
+Increases noise
+Increases data size unnecessarily
+Reduces model performance
+Important words get less importance
+Example: "I am very happy" → "happy" is key, but stopwords dominate
+
+
+3. When removing stopwords is harmful
+
+Scenario 1: Sentiment Analysis
+"I am not happy"
+Removing "not" → meaning becomes wrong
+
+Scenario 2: Question Answering
+
+"What is your name?"
+Removing "what", "is" → sentence loses structure
+
+
+4. Stemming vs Lemmatization
+
+Stemming
+method: cuts words
+output:May be incorrect
+example:"running" will be "run" or "runn"
+Accuarcy:lower
+
+Lemmatization
+method:uses dictionary
+output:correct word
+example:"running" will be "run"
+Accuarcy:"high"

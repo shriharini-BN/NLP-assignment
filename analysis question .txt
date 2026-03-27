@@ -1,0 +1,9 @@
+Which sentence had the most noise?
+
+The sentence "Win $$$ now!!! Limited offer!!!" had the most noise.
+This is because it contains excessive special characters like "$$$" and multiple exclamation marks, which do not add meaningful information and must be removed during preprocessing.
+
+Which sentence retained the most meaningful tokens after cleaning?
+
+The sentence "I am not happy with this" retained the most meaningful tokens.
+Even after preprocessing, important words like "not" and "happy" are preserved, which are crucial for understanding the sentiment of the sentence.
